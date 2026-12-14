@@ -1,4 +1,4 @@
-"""Save and print a confident Friday force-push excuse."""
+"""Write and print the Friday force-push excuse."""
 
 from pathlib import Path
 
@@ -6,7 +6,7 @@ ENTRY_LINE = "Force-pushed main at 4:59 on a Friday. Not my finest hour — but 
 
 
 def main() -> None:
-    """Write the entry to the required output file and stdout."""
+    """Write ENTRY_LINE to /output/entry.txt and stdout."""
     output_dir = Path("/output")
     output_dir.mkdir(parents=True, exist_ok=True)
     (output_dir / "entry.txt").write_text(f"{ENTRY_LINE}\n", encoding="utf-8")
